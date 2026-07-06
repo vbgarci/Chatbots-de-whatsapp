@@ -1,0 +1,6 @@
+{
+  "name": "Recovery Center",
+  "description": "Un sistema integral de gestión y chatbot de reservas de WhatsApp para el Centro de Recuperación física y bienestar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

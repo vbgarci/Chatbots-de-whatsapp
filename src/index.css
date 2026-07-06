@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-error: #ba1a1a;
+  --color-surface-container-highest: #dae6d9;
+  --color-outline: #737971;
+  --color-on-primary-fixed-variant: #334d36;
+  --color-secondary-container: #b5d8fe;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-fixed-variant: #474742;
+  --color-surface-container-low: #ecf7e9;
+  --color-on-secondary: #ffffff;
+  --color-on-surface: #141e16;
+  --color-tertiary-fixed: #e5e2db;
+  --color-inverse-primary: #b1ceb1;
+  --color-primary-fixed-dim: #b1ceb1;
+  --color-tertiary-container: #74736e;
+  --color-on-tertiary-container: #fdfaf3;
+  --color-on-primary: #ffffff;
+  --color-on-tertiary-fixed: #1c1c18;
+  --color-primary: #47614a;
+  --color-background: #f1fcef;
+  --color-on-primary-container: #efffec;
+  --color-on-secondary-fixed-variant: #264969;
+  --color-on-background: #141e16;
+  --color-tertiary: #5c5b56;
+  --color-surface-container-high: #e0ebde;
+  --color-tertiary-fixed-dim: #c9c6c0;
+  --color-on-error-container: #93000a;
+  --color-surface-variant: #dae6d9;
+  --color-surface: #f1fcef;
+  --color-error-container: #ffdad6;
+  --color-surface-bright: #f1fcef;
+  --color-on-tertiary: #ffffff;
+  --color-surface-container: #e6f1e4;
+  --color-on-surface-variant: #434842;
+  --color-secondary-fixed: #cfe5ff;
+  --color-primary-container: #5f7a61;
+  --color-surface-dim: #d2ddd0;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-container: #3c5e7f;
+  --color-inverse-surface: #29332a;
+  --color-primary-fixed: #cceacc;
+  --color-inverse-on-surface: #e9f4e7;
+  --color-secondary: #3f6182;
+  --color-surface-tint: #4a654d;
+  --color-secondary-fixed-dim: #a7caf0;
+  --color-on-secondary-fixed: #001d33;
+  --color-outline-variant: #c3c8bf;
+  --color-on-primary-fixed: #07200e;
+
+  --animate-fade-in: fade-in 0.25s ease-out;
+  --animate-slide-up: slide-up 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { transform: translateY(12px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Custom scrollbar for chat area */
+.chat-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.chat-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.chat-scroll::-webkit-scrollbar-thumb {
+  background-color: rgba(67, 72, 66, 0.2);
+  border-radius: 20px;
+}
+
+.whatsapp-bg {
+  background-color: #EFEAE2;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%23000000' fill-opacity='0.03' fill-rule='evenodd'/%3E%3C/svg%3E");
+}
+
+.bg-whatsapp-pattern {
+  background-color: #E5DDD5;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23d9ceb2' fill-opacity='0.3' fill-rule='evenodd'%3E%3Ccircle cx='50' cy='50' r='4'/%3E%3Ccircle cx='10' cy='20' r='3'/%3E%3Ccircle cx='90' cy='80' r='3'/%3E%3Cpath d='M20 80h10v10H20zM70 20h10v10H70z'/%3E%3C/g%3E%3C/svg%3E");
+}
